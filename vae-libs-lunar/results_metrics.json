@@ -1,0 +1,57 @@
+{
+ "VAE z=16": {
+  "line_rmse": 0.004174427594989538,
+  "hd_rmse": 0.010011419653892517,
+  "cont_rmse": 0.004615858197212219,
+  "hd_snr_db": 20.09147834777832,
+  "dfrac_mae": 0.11355382585342919,
+  "dfrac_mae_resolved": 0.093233454979959,
+  "dfrac_mae_blended": 0.12591978797961792
+ },
+ "VAE z=16 weighted": {
+  "line_rmse": 0.003891242202371359,
+  "hd_rmse": 0.0048060668632388115,
+  "cont_rmse": 0.005210603587329388,
+  "hd_snr_db": 26.465595245361328,
+  "dfrac_mae": 0.0740847027027691,
+  "dfrac_mae_resolved": 0.06945571159067843,
+  "dfrac_mae_blended": 0.07611133329486446
+ },
+ "VAE z=4": {
+  "line_rmse": 0.013076132163405418,
+  "hd_rmse": 0.02950417995452881,
+  "cont_rmse": 0.007616142742335796,
+  "hd_snr_db": 10.703720092773438,
+  "dfrac_mae": 0.38244409722937617,
+  "dfrac_mae_resolved": 0.3975883984989169,
+  "dfrac_mae_blended": 0.37976015123676143
+ },
+ "SG + ALS": {
+  "line_rmse": 0.016508763943214416,
+  "hd_rmse": 0.011872515297854444,
+  "cont_rmse": 0.007625529370734198,
+  "hd_snr_db": 18.610536008501505,
+  "dfrac_mae": 0.11602978352776513,
+  "dfrac_mae_resolved": 0.039659407581537076,
+  "dfrac_mae_blended": 0.20868355067734745
+ },
+ "Raw input": {
+  "line_rmse": 0.011768958531320095,
+  "hd_rmse": 0.01197323203086853,
+  "cont_rmse": 0.6500042676925659,
+  "hd_snr_db": 18.53716278076172
+ },
+ "Ground-truth lines": {
+  "dfrac_mae": 0.0020973045065671974,
+  "dfrac_mae_resolved": 0.002158304871080974,
+  "dfrac_mae_blended": 0.0027500770756651765
+ },
+ "classification_acc_5fold": {
+  "VAE latent z=16": 0.7849999999999999,
+  "VAE latent z=4": 0.418,
+  "VAE latent z=16 weighted": 0.8845000000000001,
+  "PCA(16) of raw spectra": 0.9270000000000002
+ },
+ "n_test": 2000,
+ "n_dfrac_eval": 700
+}
